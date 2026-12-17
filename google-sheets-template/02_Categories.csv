@@ -1,0 +1,12 @@
+category_id,name,slug,description,icon,sort_order,status
+getting-started,Getting Started,getting-started,"What Coursera is, NavGurukul email setup, and Day-1 steps.",Rocket,1,published
+account-login,Account & Login,account-login,"Chrome profile, NavGurukul email ID, Coursera invite & password.",KeyRound,2,published
+mentor-dashboard,Mentor Dashboard,mentor-dashboard,"Zuvy app.zuvy.org login, profile setup & booking mentor sessions.",Users,3,published
+course-selection,Course Selection,course-selection,Choosing among the 15 official DAS learning tracks & projects.,Compass,4,published
+recommended-courses,Recommended Courses,recommended-courses,"Understanding Capstone projects, tracks & sequential completion.",Sparkles,5,published
+course-enrolment,Course Enrolment,course-enrolment,Free sponsored enrolment via NavGurukul Foundation portal.,BookOpenCheck,6,published
+learning-assignments,Learning & Assignments,learning-assignments,"Quizzes, peer-graded submissions, and tracking progress.",ClipboardCheck,7,published
+certificates,Certificates,certificates,"Earning, verifying, downloading, and sharing certificates.",Award,8,published
+technical-issues,Technical Issues,technical-issues,"Video playback, progress sync, browser, and mobile app fixes.",Wrench,9,published
+programme-guidelines,Programme Guidelines,programme-guidelines,"Account rules, free access policy, and progress monitoring.",FileText,10,published
+student-support,Student Support,student-support,WhatsApp & email support contacts and escalation format.,LifeBuoy,11,published

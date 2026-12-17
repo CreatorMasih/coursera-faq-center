@@ -1,0 +1,6 @@
+step_id,step_number,title,helper_text,link_label,link_url,status
+step-1,1,Create a NavGurukul Chrome Profile & log in to Gmail,Use your official NavGurukul email (yourname23.das@navgurukul.org) — not personal Gmail,Setup guide,/guides/create-coursera-account,published
+step-2,2,Accept Coursera invite & verify 'NavGurukul Foundation',Click 'Join now' in Gmail so all Coursera courses unlock 100% FREE,Coursera steps,/guides/create-coursera-account,published
+step-3,3,Log in to Zuvy Mentor Dashboard & watch the video,"Sign in at app.zuvy.org with NavGurukul email, complete 4-part profile & book mentors",Watch video guide,/guides/mentor-dashboard-guide,published
+step-4,4,Pick your track from the 15 DAS Recommended Tracks,Complete courses sequentially (Sem 4 → Sem 5 → Sem 6) and build ★ Capstone projects,Browse tracks,/courses,published
+step-5,5,Complete graded items & download your certificate,Save PDF from Accomplishments & add to LinkedIn / Zuvy profile,Certificate guide,/guides/download-certificates,published

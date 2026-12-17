@@ -1,0 +1,132 @@
+faq_id,category,question,answer,keywords,image_url,video_url,related_links,related_faqs,is_popular,status,priority,updated_at
+faq-create-account,account-login,How do I create or access my Coursera account? (Which email should I use?),"**IMPORTANT:** You MUST use your official **NavGurukul email ID** (for example: `yourname23.das@navgurukul.org`) to access Coursera — **never use your personal Gmail ID**.
+
+### Quick Setup Steps
+1. **Create a separate Chrome Profile** on your browser (click your Chrome profile icon → **+ Add** → name it `NavGurukul - DAS`) so it stays separate from your personal Gmail.
+2. **Sign in to Gmail** (`mail.google.com`) using your NavGurukul email ID and temporary password shared by admin, then **change your temporary password** immediately.
+3. Find the email titled **""You're invited to learn on Coursera""** (check Spam/Promotions if not in Inbox) and click **Join now**.
+4. **Sign Up on Coursera** using your **NavGurukul email ID**.
+5. Once logged in, you will see **""Collections selected by NavGurukul Foundation""** — all courses inside are **100% FREE**.
+
+> **Need help?** WhatsApp **Khalilur Rehman (+91 7002447478)** or **Pratik Masih (+91 6264514759)**, or email **join-zuvy@navgurukul.org**.","account kaise banaye, login nahi ho raha, navgurukul email, navgurukul mail id, personal email, chrome profile, invite link, signup, join coursera, activation",,,Full Step-by-Step Coursera Setup Guide|/guides/create-coursera-account,"faq-enrol-course,faq-forgot-password,faq-mentor-dashboard",TRUE,published,1,2026-12-17
+faq-mentor-dashboard,mentor-dashboard,How do I log in to the Zuvy Mentor Dashboard and book a mentor session?,"Watch the official walkthrough video below and follow these 4 simple steps:
+
+1. **Go to [app.zuvy.org](https://app.zuvy.org)** and click **Login with Google**.
+2. **Select your official NavGurukul email ID** (`yourname23.das@navgurukul.org`) — do NOT use your personal email.
+3. **Complete your 4-part Student Profile**:
+   - **Basics**: Upload Resume (PDF/DOCX), add LinkedIn URL, College, Degree, Branch, Year & Graduation Date.
+   - **Skills & Projects**: Add at least **3 skills** and your projects.
+   - **Education & Experience**: Choose Fresher/Experienced and link LeetCode, CodeChef, or Codeforces.
+   - **Preferences**: Pick up to 5 target roles, up to 5 preferred cities/Remote, contact preferences, and accept Terms.
+4. **Book a Mentor Session**: Open **My Courses** → **Mentorship** → **Browse Mentors** → choose a mentor & time slot → click **Book this Session**.
+
+Under **My Sessions**, the **Join** button activates **10 minutes before** your session starts. You can also **Reschedule** (with a reason) or **Cancel** from the same tab.","mentor dashboard, zuvy login, app.zuvy.org, mentor session kaise book kare, mentorship, reschedule session, mentor video, zuvy dashboard, navgurukul mail login",,https://youtu.be/qRc8f11theE,Open Zuvy Mentor Dashboard|https://app.zuvy.org;Read Full Mentor Dashboard Guide|/guides/mentor-dashboard-guide,"faq-create-account,faq-who-to-contact",TRUE,published,2,2026-12-17
+faq-what-is-coursera,getting-started,What is Coursera and how does it work for DAS × Zuvy students?,"**Coursera** is an online learning platform offering university and industry-partner courses, specializations, and hands-on capstone projects.
+
+Through your **NavGurukul Foundation** sponsored Coursera access (for Zuvy × Dell Aspire Scholar students), you can:
+- Access all courses under **Collections selected by NavGurukul Foundation** completely **FREE**
+- Follow one of the **15 official DAS Learning Tracks** with hands-on Capstone projects
+- Watch video lessons on web or mobile, complete graded quizzes/assignments, and earn verified certificates","coursera kya hai, what is coursera, platform intro, basics, shuruat, getting started, free access",,,Explore 15 Official DAS Tracks|/courses,"faq-create-account,faq-das-tracks",TRUE,published,3,2026-12-17
+faq-enrol-course,course-enrolment,How do I enrol in a course? Why is Coursera asking me to pay?,"All courses in your **NavGurukul Foundation** Coursera portal are **100% FREE**. If Coursera asks for a credit card or payment, **STOP** — you are logged into a personal account instead of your NavGurukul account.
+
+### How to Enrol Correctly
+1. Open your **NavGurukul Chrome Profile** and log in to [coursera.org](https://www.coursera.org) using your **NavGurukul email ID** (`yourname23.das@navgurukul.org`).
+2. Confirm you see **""Collections selected by NavGurukul Foundation""** at the top-left portal switcher.
+3. Search for your course from the **DAS Recommended Courses** page and click **Enroll for Free**.
+4. Click **Go to Course** to start Module 1.","course join kaise kare, enroll, enrolment, payment maang raha hai, fees, paid dikha raha hai, free course, start course, navgurukul foundation",,,,"faq-create-account,faq-das-tracks",TRUE,published,4,2026-12-17
+faq-das-tracks,recommended-courses,What are the 15 official DAS Learning Tracks and how should I complete them?,"The **DAS Student Project Initiative** organizes recommended Coursera courses into **15 specialized Learning Tracks**:
+
+1. **Data Science & Machine Learning** (3 courses)
+2. **AI & Data Analytics** (5 courses)
+3. **Web Development** (3 courses)
+4. **Finance** (6 courses)
+5. **Electrical Engineering** (9 courses)
+6. **Civil Engineering** (6 courses)
+7. **Mechanical Engineering** (11 courses)
+8. **Operations** (9 courses)
+9. **Marketing** (7 courses)
+10. **Consulting** (7 courses)
+11. **DSA in Java** (5 courses)
+12. **DSA in Python** (8 courses)
+13. **DSA in C++** (7 courses)
+14. **Electronic Engineering** (9 courses)
+15. **Financial Modelling** (7 courses)
+
+### Important Rules
+- Courses within a track are designed to be completed **sequentially** (e.g., Semester 4 → Semester 5 → Semester 6).
+- Courses marked with **★ Capstone** include a hands-on portfolio project.
+- Use the **Courses** page on this portal to filter by your track and difficulty level.","das tracks, recommended courses, learning tracks, capstone project, semester 4 5 6, sequential, konsa course lu, track list",,,Browse All 15 Tracks|/courses,"faq-choose-course,faq-recommended-mandatory",TRUE,published,5,2026-12-17
+faq-forgot-password,account-login,What if I forget my NavGurukul email or Coursera password?,"**If you forgot your Coursera password:**
+1. Go to [coursera.org](https://www.coursera.org) inside your **NavGurukul Chrome Profile** and click **Log In**.
+2. Click **Forgot password?** and enter your **NavGurukul email ID** (`yourname23.das@navgurukul.org`).
+3. Open the reset email in your NavGurukul Gmail and set a new password.
+
+**If you forgot your NavGurukul email password or cannot access Gmail:**
+Contact the DAS × Zuvy Support Team on WhatsApp (**Khalilur Rehman: +91 7002447478** or **Pratik Masih: +91 6264514759**) or email **join-zuvy@navgurukul.org** with your name and registered email.","passward, password bhul gaya, reset password, forgot password, login issue, cant sign in, navgurukul password",,,Coursera Login Troubleshooting|https://www.coursera.support/s/article/209818553-Troubleshooting-login-issues,"faq-create-account,faq-who-to-contact",TRUE,published,6,2026-12-17
+faq-choose-course,course-selection,How do I choose the right course for my branch and level?,"Use the **Courses** page on this portal to filter by your **Learning Track** (Domain) and **Difficulty Level** (Beginner / Intermediate / Advanced).
+
+- **Pick one primary track** aligned with your engineering branch or career goal (e.g., Web Development, Data Science & ML, Mechanical, Electrical, Finance, Consulting, or DSA).
+- **Follow courses sequentially** from Beginner to Intermediate/Advanced within your track.
+- **Prioritise ★ Capstone courses** to build strong resume-ready portfolio projects.","konsa course lu, which course to choose, course selection, beginner, best course, difficulty, branch",,,Filter Courses by Track|/courses,"faq-das-tracks,faq-enrol-course",FALSE,published,7,2026-12-17
+faq-recommended-mandatory,recommended-courses,Is it mandatory to complete recommended courses?,"Not every listed course is mandatory. In our **Courses** section, each course carries a clear badge:
+
+- **Recommended**: Official DAS track courses curated for your semester projects and skill growth.
+- **Mandatory**: Only courses explicitly marked Mandatory by programme administrators.
+- **Optional**: Extra skill-building courses you can take at your own pace.
+
+Always follow your track sequentially and check with your mentor on the **Zuvy Mentor Dashboard** if you are unsure which course to start next.","mandatory hai kya, compulsory, recommended vs mandatory, optional course, zaruri hai kya",,,,"faq-das-tracks,faq-mentor-dashboard",FALSE,published,8,2026-12-17
+faq-change-course,course-enrolment,Can I change or unenroll from a selected course?,"On Coursera, you can unenroll from a course by opening **My Learning**, clicking the **three dots (⋮)** next to the course, and selecting **Unenroll**.
+
+Before switching tracks or unenrolling from a project course, discuss it with your mentor on the **Zuvy Mentor Dashboard** (`app.zuvy.org`) or check with the support team.","course change karna hai, switch course, unenroll, galat course select ho gaya, drop course",,,,"faq-choose-course,faq-enrol-course",FALSE,published,9,2026-12-17
+faq-complete-assignments,learning-assignments,How do I complete quizzes and graded assignments?,"Inside each course, open the **Grades** tab in the left sidebar to view all required graded items.
+
+- **Quizzes**: Review instructions carefully and submit. Most quizzes allow retakes after a short cooldown if you don't pass on the first try.
+- **Peer-Graded Assignments**: Submit your work and complete the required number of peer reviews for classmates so your grade finalizes.
+- **Missed a soft deadline?** Click **Reset my deadlines** inside the course — your completed progress stays safe.","assignment kaise submit kare, quiz fail, peer review, deadline missed, grades, submission",,,,"faq-progress-not-updating,faq-earn-certificates",FALSE,published,10,2026-12-17
+faq-earn-certificates,certificates,How do I earn and download my Coursera certificate?,"To earn and download your certificate:
+
+1. Complete **all graded assignments and quizzes** with the minimum passing score in the **Grades** tab.
+2. Complete **Name Verification** if prompted (ensure your full name matches your official college/ID records).
+3. Go to **Accomplishments** in your Coursera profile.
+4. Click **View Certificate** → **Download Certificate (PDF)** or add the verified link to LinkedIn.
+
+> **Note:** Certain Princeton University courses (such as *Algorithms, Part I & II* in the DSA in Java track) do not issue a Coursera certificate per Princeton's policy — this is normal.","certificate kaise download kare, cert, pdf certificate, name change, accomplishments, linkedin, no certificate",,,Coursera Certificate Help|https://www.coursera.support/s/article/209819043-Course-Certificates,"faq-complete-assignments,faq-progress-not-updating",TRUE,published,11,2026-12-17
+faq-progress-not-updating,technical-issues,What if my course progress is not updating?,"If a video or reading still shows incomplete:
+
+1. **Refresh the page** and check the **Grades** tab (only graded items block course completion).
+2. For readings, scroll to the bottom and click **Mark as completed**.
+3. For videos, watch until the final second.
+4. Confirm you are inside your **NavGurukul Chrome Profile** (not accidentally logged into a personal Gmail Coursera account).
+5. Try disabling ad-blockers or opening in an Incognito window.
+
+If progress is still stuck after 24 hours, contact **Coursera Learner Support** with a screenshot of your Grades tab.","progress update nahi ho raha, stuck at 99%, video tick nahi aa raha, sync issue, technical problem",,,,"faq-technical-issue,faq-who-to-contact",FALSE,published,12,2026-12-17
+faq-technical-issue,technical-issues,What should I do if I face a technical issue on Coursera?,"Try these quick fixes first:
+
+1. **Use your dedicated NavGurukul Chrome Profile** on the latest Chrome browser (or the official Coursera mobile app).
+2. **Disable ad-blockers / extensions** that can block Coursera quizzes or labs.
+3. **Take a screenshot** showing the exact error message and URL.
+
+For **login/invitation/NavGurukul email issues**, contact our DAS × Zuvy Support Team (**Khalilur Rehman: +91 7002447478**, **Pratik Masih: +91 6264514759**, or **join-zuvy@navgurukul.org**). For **platform bugs or certificate name fixes**, contact **Coursera Learner Support**.","error aa raha hai, video nahi chal raha, lab not loading, bug, technical issue, app crash",,,,"faq-progress-not-updating,faq-who-to-contact",FALSE,published,13,2026-12-17
+faq-programme-guidelines,programme-guidelines,What are the important DAS × Zuvy Coursera account rules?,"Please follow these official **DAS Program Coursera Guidelines**:
+
+1. **Use ONLY your NavGurukul Email ID** (`yourname23.das@navgurukul.org`) for both Coursera and the Zuvy Mentor Dashboard (`app.zuvy.org`). Never use a personal Gmail ID.
+2. **Use a separate Chrome Profile** for your NavGurukul account to avoid login conflicts.
+3. **All courses are FREE** under *Collections selected by NavGurukul Foundation* — never pay for a course.
+4. **Do NOT share your login credentials** with anyone.
+5. **Progress Visibility**: Your Coursera learning progress is visible to NavGurukul / DAS programme admins to track milestones and support you.","zuvy rules, dell aspire rules, das guidelines, account rules, share password, admin progress, free courses",,,,"faq-create-account,faq-who-to-contact",FALSE,published,14,2026-12-17
+faq-who-to-contact,student-support,Whom should I contact for Coursera or Mentor Dashboard support?,"Reach out to the **DAS × Zuvy Student Support Team** for any NavGurukul email, Coursera invitation, course track, or Mentor Dashboard issue:
+
+- **WhatsApp — Khalilur Rehman:** **+91 7002447478**
+- **WhatsApp — Pratik Masih:** **+91 6264514759**
+- **Official Support Email:** **join-zuvy@navgurukul.org**
+
+### Message Format for Faster Help
+```
+Issue: DAS - Coursera
+Name: <Your Full Name>
+Registered Email: <yourname23.das@navgurukul.org>
+Problem: <Brief description>
+Screenshot: <Attach screenshot>
+```
+
+For Coursera platform bugs (broken lab, video error, certificate name change), contact **Coursera Learner Support** directly.","contact kisse kare, help desk, support email, whatsapp number, khalil, khalilur, pratik, join-zuvy, helpline, escalation",,,Open Support Centre|/support,"faq-create-account,faq-technical-issue",TRUE,published,15,2026-12-17

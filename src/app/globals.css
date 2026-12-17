@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-primary: #2563eb;
+  --brand-primary-dark: #1d4ed8;
+  --brand-primary-soft: #eff6ff;
+  --brand-secondary: #0f172a;
+  --brand-accent: #0ea5e9;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased selection:bg-brand-primary-soft selection:text-brand-primary;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-display tracking-tight;
+  }
+}
+
+@layer utilities {
+  .brand-gradient {
+    background: linear-gradient(
+      135deg,
+      color-mix(in srgb, var(--brand-primary) 10%, #ffffff) 0%,
+      #ffffff 55%,
+      color-mix(in srgb, var(--brand-accent) 9%, #ffffff) 100%
+    );
+  }
+
+  .brand-hero-mesh {
+    background-image:
+      radial-gradient(at 15% 15%, color-mix(in srgb, var(--brand-primary) 14%, transparent) 0px, transparent 50%),
+      radial-gradient(at 85% 20%, color-mix(in srgb, var(--brand-accent) 14%, transparent) 0px, transparent 48%),
+      radial-gradient(at 50% 100%, color-mix(in srgb, var(--brand-primary) 8%, transparent) 0px, transparent 55%);
+  }
+}
+
+/* Clean print / Save-as-PDF layout for Student Guides */
+@media print {
+  header,
+  footer,
+  nav,
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+
+  .print-break-avoid {
+    break-inside: avoid;
+  }
+}

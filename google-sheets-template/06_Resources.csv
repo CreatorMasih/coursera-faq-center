@@ -1,0 +1,5 @@
+resource_id,title,description,resource_type,url,category,status
+res-mentor-dashboard,Zuvy Mentor Dashboard (app.zuvy.org),Log in with Google using your official NavGurukul email ID to complete your profile and book 1-on-1 mentor sessions.,Link,https://app.zuvy.org,mentor-dashboard,published
+res-mentor-video,Mentor Dashboard Official Walkthrough Video (YouTube),"Step-by-step video explaining how to sign in, complete your 4-part profile, and book/reschedule mentor sessions.",Video,https://youtu.be/qRc8f11theE,mentor-dashboard,published
+res-coursera-help,Official Coursera Learner Help Center,"Coursera's official documentation for platform bugs, ID verification, and mobile app issues.",Link,https://www.coursera.support/s/learner-help-center,technical-issues,published
+res-coursera-mobile,Coursera Mobile App (Android & iOS),Download lectures for offline viewing on low-bandwidth connections.,Link,https://www.coursera.org/about/mobile,getting-started,published
