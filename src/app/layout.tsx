@@ -14,18 +14,30 @@ const jakarta = Plus_Jakarta_Sans({
   display: "swap",
 });
 
+const appUrl =
+  process.env.NEXT_PUBLIC_APP_URL?.replace(/\/+$/, "") ||
+  "https://coursera-faq-center.vercel.app";
+
 export const metadata: Metadata = {
+  metadataBase: new URL(appUrl),
   title: {
-    default: "Coursera Student Help Center | Zuvy & Dell Aspire Scholar",
+    default: "Coursera Student Help Center | Zuvy × Dell Aspire Scholar",
     template: "%s | Coursera Student Help Center",
   },
   description:
-    "Your one-stop guide to Coursera learning, recommended courses, step-by-step student guides, and support for Zuvy and Dell Aspire Scholar.",
+    "Your one-stop guide to Coursera setup, 15 DAS learning tracks, Zuvy Mentor Dashboard, and direct student support.",
   openGraph: {
     type: "website",
-    title: "Coursera Student Help Center",
+    siteName: "Coursera Student Help Center",
+    title: "Coursera Student Help Center | Zuvy × Dell Aspire Scholar",
     description:
-      "Everything you need to know about Coursera — FAQs, guides, course recommendations, and student support.",
+      "Everything you need to know about Coursera — NavGurukul email setup, 15 DAS tracks, Mentor Dashboard & student support.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Coursera Student Help Center | Zuvy × Dell Aspire Scholar",
+    description:
+      "Everything you need to know about Coursera — NavGurukul email setup, 15 DAS tracks, Mentor Dashboard & student support.",
   },
 };
 
