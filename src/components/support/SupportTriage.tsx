@@ -45,10 +45,10 @@ const TRIAGE_OPTIONS = [
   },
   {
     id: "tech",
-    label: "Coursera Video, Quiz, Progress or Certificate Bug",
+    label: "Coursera Video, Quiz, Progress or Certificate Issue",
     description: "Progress stuck at 99%, lab error, or legal name on certificate",
     keywords: ["progress", "technical", "certificate", "assignment"],
-    targetTeam: "coursera" as const,
+    targetTeam: "programme" as const,
   },
 ];
 
@@ -67,10 +67,7 @@ export function SupportTriage({
     })
     .slice(0, 3);
 
-  const recommendedContact =
-    selected.targetTeam === "coursera"
-      ? contacts.find((c) => c.team_name.toLowerCase().includes("coursera")) ?? contacts[0]
-      : contacts.find((c) => !c.team_name.toLowerCase().includes("coursera")) ?? contacts[0];
+  const recommendedContact = contacts[0];
 
   return (
     <div className="space-y-10">

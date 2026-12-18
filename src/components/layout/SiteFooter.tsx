@@ -10,9 +10,11 @@ export function SiteFooter({ settings }: { settings: SiteSettings }) {
         <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
           <div className="space-y-3 sm:col-span-2">
             <CoBrandedLogo settings={settings} compact />
-            <p className="max-w-md text-sm text-slate-600 leading-relaxed">
-              {settings.tagline}
-            </p>
+            {settings.tagline && (
+              <p className="max-w-md text-sm text-slate-600 leading-relaxed">
+                {settings.tagline}
+              </p>
+            )}
           </div>
 
           <div>

@@ -20,8 +20,7 @@ export function getInitialDemoData(): HelpCenterData {
       partner_1_logo_url: "/logos/zuvy-logo.png",
       partner_2_name: "Dell Aspire Scholar",
       partner_2_logo_url: "/logos/dell-aspire-logo.svg",
-      tagline:
-        "Co-branded Coursera & Mentor Dashboard support hub for Zuvy × Dell Aspire Scholar students.",
+      tagline: "",
       primary_color: "#0076ce",
       secondary_color: "#0f172a",
       accent_color: "#4f46e5",
@@ -30,7 +29,7 @@ export function getInitialDemoData(): HelpCenterData {
         "Your one-stop guide to Coursera setup, 15 DAS learning tracks, Zuvy Mentor Dashboard & student support.",
       support_email: "join-zuvy@navgurukul.org",
       support_url:
-        "https://wa.me/917002447478?text=Issue%3A%20DAS%20-%20Coursera%0AName%3A%20%0ARegistered%20Email%3A%20%0AProblem%3A%20",
+        "https://wa.me/916264514759?text=Issue%3A%20DAS%20-%20Coursera%0AName%3A%20%0ARegistered%20Email%3A%20%0AProblem%3A%20",
     },
     categories: [
       {
@@ -1411,61 +1410,43 @@ export function getInitialDemoData(): HelpCenterData {
     ],
     supportContacts: [
       {
-        contact_id: "sup-khalil-whatsapp",
-        team_name: "Khalilur Rehman — DAS × Zuvy Support",
+        contact_id: "sup-pratik-whatsapp",
+        team_name: "Pratik Masih — DAS × Zuvy Student Support",
         issue_types: [
-          "Missing Coursera invitation or NavGurukul email login issue",
-          "Mentor Dashboard (app.zuvy.org) access or session booking help",
-          "Recommended DAS track & course selection queries",
-          "Account activation & programme support",
+          "Coursera account setup, invitation & NavGurukul email login issues",
+          "Mentor Dashboard (app.zuvy.org) access & session booking help",
+          "Coursera video, quiz, progress sync & certificate support",
+          "15 DAS learning tracks, course selection & programme queries",
         ],
         description:
-          "WhatsApp +91 7002447478 or email join-zuvy@navgurukul.org for fast DAS × Zuvy Coursera & Mentor Dashboard support.",
+          "WhatsApp +91 6264514759 or email join-zuvy@navgurukul.org — we handle all Coursera, Mentor Dashboard, and DAS student issues directly.",
+        contact_email: "join-zuvy@navgurukul.org",
+        support_link:
+          "https://wa.me/916264514759?text=Issue%3A%20DAS%20-%20Coursera%0AName%3A%20%0ARegistered%20Email%3A%20%0AProblem%3A%20",
+        escalation_instructions:
+          "Send your WhatsApp message in this format: Issue: DAS - Coursera | Name | Registered NavGurukul Email | Problem | Screenshot.",
+        response_sla: "WhatsApp: +91 6264514759",
+        sort_order: 1,
+        status: "published",
+      },
+      {
+        contact_id: "sup-khalil-whatsapp",
+        team_name: "Khalilur Rehman — DAS × Zuvy Student Support",
+        issue_types: [
+          "Coursera account setup, invitation & NavGurukul email login issues",
+          "Mentor Dashboard (app.zuvy.org) access & session booking help",
+          "Coursera video, quiz, progress sync & certificate support",
+          "15 DAS learning tracks, course selection & programme queries",
+        ],
+        description:
+          "WhatsApp +91 7002447478 or email join-zuvy@navgurukul.org — we handle all Coursera, Mentor Dashboard, and DAS student issues directly.",
         contact_email: "join-zuvy@navgurukul.org",
         support_link:
           "https://wa.me/917002447478?text=Issue%3A%20DAS%20-%20Coursera%0AName%3A%20%0ARegistered%20Email%3A%20%0AProblem%3A%20",
         escalation_instructions:
           "Send your WhatsApp message in this format: Issue: DAS - Coursera | Name | Registered NavGurukul Email | Problem | Screenshot.",
         response_sla: "WhatsApp: +91 7002447478",
-        sort_order: 1,
-        status: "published",
-      },
-      {
-        contact_id: "sup-pratik-whatsapp",
-        team_name: "Pratik Masih — DAS × Zuvy Support",
-        issue_types: [
-          "Coursera invitation or portal access issues",
-          "Mentor Dashboard profile & booking assistance",
-          "DAS programme guidelines & cohort queries",
-        ],
-        description:
-          "WhatsApp +91 6264514759 or email join-zuvy@navgurukul.org for DAS × Zuvy student support.",
-        contact_email: "join-zuvy@navgurukul.org",
-        support_link:
-          "https://wa.me/916264514759?text=Issue%3A%20DAS%20-%20Coursera%0AName%3A%20%0ARegistered%20Email%3A%20%0AProblem%3A%20",
-        escalation_instructions:
-          "Include: Issue: DAS - Coursera | Name | Registered NavGurukul Email | Problem | Screenshot for quick resolution.",
-        response_sla: "WhatsApp: +91 6264514759",
         sort_order: 2,
-        status: "published",
-      },
-      {
-        contact_id: "sup-coursera-global",
-        team_name: "Coursera Learner Support",
-        issue_types: [
-          "Video playback or quiz/lab technical glitches",
-          "Course progress stuck after completing items",
-          "ID or legal name verification on certificates",
-          "Coursera account password or 2FA lockouts",
-        ],
-        description:
-          "For platform-level technical bugs, Coursera's own support team can directly inspect your account and course backend.",
-        contact_email: "",
-        support_link: "https://www.coursera.support/s/learner-help-center",
-        escalation_instructions:
-          "Open the Coursera Learner Help Center, log in with your NavGurukul Coursera account, and click 'Contact Us' at the bottom of any article.",
-        response_sla: "Handled by Coursera",
-        sort_order: 3,
         status: "published",
       },
     ],

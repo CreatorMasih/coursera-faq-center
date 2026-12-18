@@ -64,7 +64,7 @@ export default async function HomePage() {
     {
       href: "/support",
       title: "WhatsApp Help",
-      sub: "Khalilur & Pratik",
+      sub: "Pratik & Khalilur",
       icon: LifeBuoy,
       color: "bg-amber-50 text-amber-600",
     },
