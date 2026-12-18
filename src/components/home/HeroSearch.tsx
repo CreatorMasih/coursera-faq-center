@@ -14,11 +14,11 @@ interface HeroSearchProps {
 }
 
 const SUGGESTED_CHIPS = [
-  "Create account",
-  "Forgot password",
+  "NavGurukul email",
+  "Mentor Dashboard",
   "Certificate download",
-  "Progress not updating",
-  "Mandatory courses",
+  "Free enrolment",
+  "15 DAS tracks",
 ];
 
 export function HeroSearch({ faqs, guides, courses }: HeroSearchProps) {
@@ -91,7 +91,7 @@ export function HeroSearch({ faqs, guides, courses }: HeroSearchProps) {
             setOpen(true);
           }}
           onFocus={() => setOpen(true)}
-          placeholder='Ask anything — e.g. "certificate download", "login nahi ho raha", "enrol"...'
+          placeholder='Search anything — e.g. "NavGurukul email", "Mentor Dashboard", "certificate"...'
           className="w-full rounded-2xl border border-slate-200/90 bg-white py-3.5 pl-12 pr-28 text-sm sm:text-base text-slate-900 shadow-card placeholder:text-slate-400 focus:border-brand-primary focus:outline-none focus:ring-4 focus:ring-brand-primary-soft"
           aria-label="Search Coursera FAQs, guides, and courses"
         />

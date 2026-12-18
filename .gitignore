@@ -9,3 +9,5 @@ npm-debug.log*
 .DS_Store
 *.tsbuildinfo
 next-env.d.ts
+coursera-help-center-*.json
+*-service-account*.json

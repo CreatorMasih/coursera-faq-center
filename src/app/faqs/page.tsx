@@ -23,7 +23,7 @@ export default async function FaqsPage({
             Frequently Asked Questions
           </h1>
           <p className="mt-2 text-sm sm:text-base text-slate-600">
-            Search verified Coursera answers in English or Hinglish across all categories.
+            Search verified Coursera &amp; Mentor Dashboard answers across all categories.
           </p>
         </div>
 

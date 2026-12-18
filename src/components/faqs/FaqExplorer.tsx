@@ -87,7 +87,7 @@ export function FaqExplorer({
             type="search"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder='Search FAQs in English or Hinglish (e.g. "passward", "certificate", "enrol")...'
+            placeholder='Search FAQs (e.g. "NavGurukul email", "certificate", "Mentor Dashboard")...'
             className="w-full rounded-xl border border-slate-200 bg-slate-50 py-2.5 pl-10 pr-9 text-sm text-slate-900 placeholder:text-slate-400 focus:border-brand-primary focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-primary-soft"
           />
           {query && (

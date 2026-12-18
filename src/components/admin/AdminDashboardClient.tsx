@@ -399,7 +399,7 @@ export function AdminDashboardClient({
               <div>
                 <h2 className="font-display text-lg font-bold text-slate-900">Manage FAQs</h2>
                 <p className="text-xs text-slate-500">
-                  Add Markdown answers, English &amp; Hinglish search keywords, images, and videos.
+                  Add Markdown answers, search keywords, images, and videos.
                 </p>
               </div>
               <button
@@ -512,7 +512,7 @@ export function AdminDashboardClient({
 
                     <div className="sm:col-span-2">
                       <label className="block text-xs font-semibold text-slate-700">
-                        Search Keywords (English &amp; Hinglish, comma-separated)
+                        Search Keywords (comma-separated)
                       </label>
                       <input
                         type="text"
@@ -520,7 +520,7 @@ export function AdminDashboardClient({
                         onChange={(e) =>
                           setEditingFaq({ ...editingFaq, keywords: e.target.value })
                         }
-                        placeholder="e.g. passward, login nahi ho raha, reset password"
+                        placeholder="e.g. login, navgurukul email, reset password, certificate"
                         className="mt-1 w-full rounded-xl border border-slate-200 px-3 py-2 text-sm"
                       />
                     </div>

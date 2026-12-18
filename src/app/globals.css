@@ -41,6 +41,100 @@
       radial-gradient(at 85% 20%, color-mix(in srgb, var(--brand-accent) 14%, transparent) 0px, transparent 48%),
       radial-gradient(at 50% 100%, color-mix(in srgb, var(--brand-primary) 8%, transparent) 0px, transparent 55%);
   }
+
+  .hero-dot-grid {
+    background-image: radial-gradient(rgba(15, 23, 42, 0.08) 1px, transparent 1px);
+    background-size: 24px 24px;
+    mask-image: radial-gradient(ellipse 75% 70% at 50% 45%, #000 35%, transparent 100%);
+  }
+
+  .hero-gradient-text {
+    background: linear-gradient(
+      90deg,
+      var(--brand-primary) 0%,
+      var(--brand-accent) 45%,
+      #0284c7 75%,
+      var(--brand-primary) 100%
+    );
+    background-size: 220% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: heroGradientShift 6s ease-in-out infinite;
+  }
+
+  .animate-float-slow {
+    animation: heroFloatSlow 6s ease-in-out infinite;
+  }
+
+  .animate-float-reverse {
+    animation: heroFloatReverse 7.2s ease-in-out infinite;
+  }
+
+  .animate-orb-drift {
+    animation: heroOrbDrift 12s ease-in-out infinite;
+  }
+
+  .animate-fade-up {
+    animation: heroFadeUp 0.55s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+}
+
+@keyframes heroGradientShift {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+@keyframes heroFloatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-9px);
+  }
+}
+
+@keyframes heroFloatReverse {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(9px);
+  }
+}
+
+@keyframes heroOrbDrift {
+  0%, 100% {
+    transform: translate(0px, 0px) scale(1);
+  }
+  50% {
+    transform: translate(18px, -14px) scale(1.06);
+  }
+}
+
+@keyframes heroFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-gradient-text,
+  .animate-float-slow,
+  .animate-float-reverse,
+  .animate-orb-drift,
+  .animate-fade-up {
+    animation: none !important;
+  }
 }
 
 /* Clean print / Save-as-PDF layout for Student Guides */

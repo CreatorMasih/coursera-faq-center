@@ -16,7 +16,7 @@ import { MarkdownRenderer } from "@/components/ui/MarkdownRenderer";
 
 const QUICK_PROMPTS = [
   "How do I create my Coursera account?",
-  "Certificate kaise download kare?",
+  "How do I download my certificate?",
   "My course progress is not updating",
   "Is it mandatory to complete recommended courses?",
 ];
@@ -92,7 +92,7 @@ export function SmartAssistantWidget({ brandLabel }: { brandLabel: string }) {
             {!result && !loading && (
               <div className="space-y-3">
                 <div className="rounded-2xl rounded-tl-sm border border-slate-200 bg-white p-3.5 text-xs sm:text-sm text-slate-700 shadow-sm">
-                  Hi! Ask me anything about Coursera in English or Hinglish. I only search{" "}
+                  Hi! Ask me anything about Coursera or the Zuvy Mentor Dashboard. I only search{" "}
                   <strong className="text-slate-900">administrator-approved FAQs and guides</strong>{" "}
                   so you never get wrong policy advice.
                 </div>

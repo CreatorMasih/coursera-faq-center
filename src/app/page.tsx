@@ -11,6 +11,7 @@ import {
   LifeBuoy,
   PlayCircle,
   ShieldCheck,
+  Sparkles,
   Users,
 } from "lucide-react";
 import { getPublicHelpCenterData } from "@/lib/sheets/repository";
@@ -69,16 +70,73 @@ export default async function HomePage() {
     },
   ];
 
+  const headingWords = s.hero_heading.trim().split(/\s+/);
+  const headingLead =
+    headingWords.length > 2 ? headingWords.slice(0, -2).join(" ") + " " : "";
+  const headingAccent =
+    headingWords.length > 2 ? headingWords.slice(-2).join(" ") : s.hero_heading;
+
   return (
     <SiteShell>
-      {/* Clean, Mobile-First Hero */}
+      {/* Dynamic, Animated Premium Hero */}
       <section className="relative overflow-hidden border-b border-slate-200/80 bg-white brand-hero-mesh">
-        <div className="mx-auto max-w-4xl px-4 py-8 sm:px-6 sm:py-14 text-center">
-          <h1 className="mx-auto max-w-2xl font-display text-2xl font-extrabold tracking-tight text-slate-900 sm:text-4xl lg:text-5xl leading-tight">
-            {s.hero_heading}
+        {/* Subtle animated background dot grid & drifting glow orbs */}
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 hero-dot-grid opacity-70"
+        />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -top-20 -left-16 h-64 w-64 rounded-full bg-blue-400/20 blur-3xl animate-orb-drift"
+        />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -bottom-24 -right-12 h-72 w-72 rounded-full bg-indigo-400/20 blur-3xl animate-float-reverse"
+        />
+
+        {/* Floating decorative glass cards on desktop */}
+        <div
+          aria-hidden="true"
+          className="pointer-events-none hidden xl:flex items-center gap-2.5 absolute left-8 top-16 rounded-2xl border border-white/80 bg-white/85 px-3.5 py-2.5 shadow-card backdrop-blur-md animate-float-slow"
+        >
+          <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-emerald-50 text-emerald-600">
+            <ShieldCheck className="h-4 w-4" />
+          </span>
+          <div className="text-left">
+            <div className="text-xs font-bold text-slate-900">100% Free Access</div>
+            <div className="text-[11px] text-slate-500">Via NavGurukul Email</div>
+          </div>
+        </div>
+
+        <div
+          aria-hidden="true"
+          className="pointer-events-none hidden xl:flex items-center gap-2.5 absolute right-8 top-24 rounded-2xl border border-white/80 bg-white/85 px-3.5 py-2.5 shadow-card backdrop-blur-md animate-float-reverse"
+        >
+          <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-indigo-50 text-indigo-600">
+            <Sparkles className="h-4 w-4" />
+          </span>
+          <div className="text-left">
+            <div className="text-xs font-bold text-slate-900">15 Official Tracks</div>
+            <div className="text-[11px] text-slate-500">Capstones &amp; Mentors</div>
+          </div>
+        </div>
+
+        <div className="relative mx-auto max-w-4xl px-4 py-9 sm:px-6 sm:py-16 text-center">
+          {/* Live animated badge */}
+          <div className="animate-fade-up inline-flex items-center gap-2 rounded-full border border-blue-200/80 bg-white/90 px-3.5 py-1.5 text-xs font-semibold text-slate-700 shadow-soft backdrop-blur-sm">
+            <span className="relative flex h-2 w-2">
+              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
+              <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-500" />
+            </span>
+            Official {s.partner_1_name} × {s.partner_2_name} Student Support Hub
+          </div>
+
+          <h1 className="animate-fade-up mx-auto mt-4 max-w-2xl font-display text-2xl font-extrabold tracking-tight text-slate-900 sm:text-4xl lg:text-5xl leading-[1.15]">
+            {headingLead}
+            <span className="hero-gradient-text">{headingAccent}</span>
           </h1>
 
-          <p className="mx-auto mt-2.5 max-w-xl text-sm text-slate-600 sm:text-base">
+          <p className="animate-fade-up mx-auto mt-3 max-w-xl text-sm text-slate-600 sm:text-base">
             {s.hero_subtitle}
           </p>
 
@@ -96,10 +154,10 @@ export default async function HomePage() {
                 <Link
                   key={item.href}
                   href={item.href}
-                  className="group flex items-center gap-3 rounded-2xl border border-slate-200/90 bg-white/95 p-3 sm:p-4 shadow-soft transition-all hover:-translate-y-0.5 hover:border-brand-primary hover:shadow-card"
+                  className="group flex items-center gap-3 rounded-2xl border border-slate-200/90 bg-white/95 p-3 sm:p-4 shadow-soft transition-all duration-200 hover:-translate-y-1 hover:border-brand-primary hover:shadow-card"
                 >
                   <div
-                    className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl ${item.color}`}
+                    className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl transition-transform duration-200 group-hover:scale-110 ${item.color}`}
                   >
                     <Icon className="h-5 w-5" />
                   </div>
