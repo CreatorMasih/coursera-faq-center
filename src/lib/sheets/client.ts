@@ -14,11 +14,27 @@ export const SHEET_TABS = {
   searchLogs: "Search_Logs",
 } as const;
 
+function resolveSheetId(): string {
+  return (
+    process.env.GOOGLE_SHEET_ID?.trim() ||
+    process.env.GOOGLE_SHEETS_SPREADSHEET_ID?.trim() ||
+    ""
+  );
+}
+
+function resolvePrivateKey(): string {
+  const raw =
+    process.env.GOOGLE_PRIVATE_KEY?.trim() ||
+    process.env.GOOGLE_SERVICE_ACCOUNT_PRIVATE_KEY?.trim() ||
+    "";
+  return raw.replace(/\\n/g, "\n");
+}
+
 export function isGoogleSheetsConfigured(): boolean {
   return Boolean(
-    process.env.GOOGLE_SHEET_ID?.trim() &&
+    resolveSheetId() &&
       process.env.GOOGLE_SERVICE_ACCOUNT_EMAIL?.trim() &&
-      process.env.GOOGLE_PRIVATE_KEY?.trim()
+      resolvePrivateKey()
   );
 }
 
@@ -28,7 +44,7 @@ export function getSheetsClient(): sheets_v4.Sheets {
   if (cachedClient) return cachedClient;
 
   const email = process.env.GOOGLE_SERVICE_ACCOUNT_EMAIL?.trim();
-  const privateKey = process.env.GOOGLE_PRIVATE_KEY?.replace(/\\n/g, "\n");
+  const privateKey = resolvePrivateKey();
 
   if (!email || !privateKey) {
     throw new Error("Google Sheets Service Account credentials are not configured.");
@@ -45,7 +61,7 @@ export function getSheetsClient(): sheets_v4.Sheets {
 }
 
 export function getSheetId(): string {
-  const id = process.env.GOOGLE_SHEET_ID?.trim();
+  const id = resolveSheetId();
   if (!id) throw new Error("GOOGLE_SHEET_ID is not configured.");
   return id;
 }
