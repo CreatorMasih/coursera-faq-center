@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0076ce" />
+      <stop offset="100%" stop-color="#4f46e5" />
+    </linearGradient>
+  </defs>
+  <!-- Rounded app tile -->
+  <rect width="64" height="64" rx="16" fill="url(#bg)" />
+  <!-- Crisp FAQ speech bubble -->
+  <path
+    d="M16 20C16 16.6863 18.6863 14 22 14H42C45.3137 14 48 16.6863 48 20V38C48 41.3137 45.3137 44 42 44H29L20 51V44H22C18.6863 44 16 41.3137 16 38V20Z"
+    fill="#ffffff"
+  />
+  <!-- Bold question mark inside bubble -->
+  <path
+    d="M27.6 25.5C27.6 22.8 29.7 21 32.3 21C35.1 21 37 22.7 37 25.1C37 27.1 35.8 28.2 34.1 29.1C32.8 29.8 32.2 30.5 32.2 32V32.8"
+    stroke="#0076ce"
+    stroke-width="3.6"
+    stroke-linecap="round"
+  />
+  <circle cx="32.2" cy="37.4" r="2.2" fill="#4f46e5" />
+</svg>
